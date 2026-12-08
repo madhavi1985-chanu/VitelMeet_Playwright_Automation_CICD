@@ -7,7 +7,7 @@ node_modules/
 /playwright/.cache/
 /playwright/.auth/
 # Allure generated reports
-
+allure-results/
 allure-report/
 
 # Playwright generated reports
