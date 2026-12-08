@@ -36,3 +36,13 @@ pipeline {
         }
     }
 }
+post {
+    always {
+        allure results: [[path: 'allure-results']]
+
+        archiveArtifacts(
+            artifacts: 'allure-results/**',
+            allowEmptyArchive: true
+        )
+    }
+}
