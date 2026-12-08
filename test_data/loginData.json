@@ -1,0 +1,91 @@
+{
+    "valid_user": {
+        "email": "testing@mailinator.com",
+        "password": "Test@1234"
+    },
+    "Invalid_user": {
+        "email": "testing123",
+        "password": "Test@1230"
+    },
+    "Invalid_password": {
+        "email": "testing@mailinator.com",
+        "password": "Test@1230"
+    },
+    "Empty_email": {
+        "email": "",
+        "password": "Test@1234"
+    },
+    "Empty_password": {
+        "email": "testing@mailinator.com",
+        "password": ""
+    },
+    "Empty_email_password": {
+        "email": "",
+        "password": ""
+    },
+    "Invalid_email_format": {
+        "email": "testingmailinator.com",
+        "password": "Test@1234"
+    },
+    "Invalid_email_format2": {
+        "email": "testing@mailinatorcom",
+        "password": "Test@1234"
+    },
+    "Invalid_email_format3": {
+        "email": "testing@mailinator.",
+        "password": "Test@1234"
+    },
+    "Invalid_email_format4": {
+        "email": "testing@mailinator.c",
+        "password": "Test@1234"
+    },
+    "Empty_spacein_email": {
+        "email": " testing  @mailinator.com ",
+        "password": "Test@1234"
+    },
+    "Email_with_spaces": {
+        "email": "   testing@mailinator.com ",
+        "password": "Test@1234"
+    },
+    "Email_with_special_characters": {
+        "email": "testing@!mailinator.com",
+        "password": "Test@1234"
+    },
+    "Email_with_special_characters2": {
+        "email": "testing@#mailinator.com",
+        "password": "Test@1234"
+    },
+    "Email_with_special_characters3": {
+        "email": "testing@$mailinator.com",
+        "password": "Test@1234"
+    },
+    "Email_with_only_special_characters": {
+        "email": "@#$%^&*)@mailinator.com",
+        "password": "Test@1234"
+    },
+    "Password_with_spaces": {
+        "email": "testing@mailinator.com",
+        "password": "Test@1234"
+    },
+    "SQL_injection_in_email": {
+        "email": "' OR '1'='1",
+        "password": "Test@1234"
+    },
+    "SQL_injection_in_password": {
+        "email": "testing@!mailinator.com",
+        "password": "' OR '1'='1"
+    },
+    "Password_case_sensitivity": {
+        "email": "testing@!mailinator.com",
+        "password": "test@1234"
+    },
+    "Unregistered_email": {
+        "email": "fhdgfdh@mailinator.com",
+        "password": "Test@1234"
+    },
+    "Inactive_email": {
+        "email": "pss01@mailiantor.com",
+        "password": "Test@1234"
+    }
+
+}
