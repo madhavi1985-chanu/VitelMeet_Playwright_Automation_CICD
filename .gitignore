@@ -6,3 +6,10 @@ node_modules/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+# Allure generated reports
+
+allure-report/
+
+# Playwright generated reports
+playwright-report/
+test-results/
