@@ -1,0 +1,1 @@
+{"id":"d90a7666db4684a0c70b6a34c0e82c5a.5bd835b0d6b1d4ada3b9f0db936e82c8","fullName":"ForgotPassword.spec.ts:14:5","name":"verify forgot password link navigates to forgot password page and check the UI","status":"passed","testResultsByEnv":{"default":"ff8c9ed31b0d5e74bc91fe9554685c9b"}}
